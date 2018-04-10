@@ -6,3 +6,5 @@ Aside from the constitution, everything is more of a guideline rather than a har
 
 To get a mod to do something, please report to a mod, if that fails, go to mega mod, and if you really need it, report to me (Gatlen). Contact info in footer.
 
+When there is a case in which the current rules allow for and you change the rules, the current case passes using the current rules. (Basically, you can't change the rules in the moment a case is being decided so you can't make up rules as you go.)
+

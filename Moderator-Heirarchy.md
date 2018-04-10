@@ -27,3 +27,7 @@ MicroMod is ACTUALLY a pity/shut up roll for those who want power within the ser
 ### Can lose if...
 
 A moderator any single monitor decides to. If there is any disagreement, it is removed.
+
+
+## Notes:
+* Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.

@@ -24,6 +24,7 @@ Abuse of power including harassing a single person. Creation of many unnecessary
 ### Prereqs
 * Member for over 3 months
 * 2:1 agreement to disagreement on server
+* Micromod for 2 weeks
 
 ## MicroMod
 
@@ -33,9 +34,10 @@ MicroMod is ACTUALLY a pity/shut up roll for those who want power within the ser
 ### Can lose if...
 A moderator any single monitor decides to. If there is any disagreement, it is removed.
 
-## Prereqs
+### Prereqs
 * Member for over a month
-* Little bitch
+* Little bitch (KAIDEN)
+* 2:1 agreement to disagreement on server
 
 ## Notes:
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.

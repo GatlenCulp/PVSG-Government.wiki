@@ -29,7 +29,7 @@ Abuse of power including harassing a single person. Creation of many unnecessary
 ## MicroMod
 
 ### Perms
-MicroMod is ACTUALLY a pity/shut up roll for those who want power within the server so you give them permissions that don't really matter all that much. This is the step before mod. They can manage roles and nicknames for new comers.
+MicroMod is ACTUALLY a pity/shut up roll for those who want power within the server so you give them permissions that don't really matter all that much. This is the step before mod. They can manage roles and nicknames for new comers. If you are a micromod reading this, congrats, you'll make a great mod one day.
 
 ### Can lose if...
 A moderator any single monitor decides to. If there is any disagreement, it is removed.

@@ -1,0 +1,1 @@
+Muting can be initiated if there is spam (specifically being 5 random messages within the time span of 1 minute or 5 longer random messages within the time span of 3 minutes (400 characters+) and can last for a maximum of 2 days.

@@ -1,0 +1,1 @@
+Besides the #bots-and-spam, bots may be used in other channels but use of the bot 8 times outside of the channel within a day results in a mute if requested.

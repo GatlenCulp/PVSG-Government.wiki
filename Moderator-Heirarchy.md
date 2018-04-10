@@ -10,6 +10,9 @@ These are only for class admins. That means there is one for class of 2022, 2021
 ### Can lose if...
 Only if Gatlen Culp believes it should happen.
 
+### Prereqs
+* Is mod
+
 ## Mod
 
 ### Perms
@@ -18,16 +21,21 @@ The moderator is there to control spam, change nick names, and manage roles. The
 ### Can lose if...
 Abuse of power including harassing a single person. Creation of many unnecessary PUBLIC channels (accessible to anyone and not just a couple of people). Changing nicknames to something besides their actual name for a prolonged amount of time.
 
+### Prereqs
+* Member for over 3 months
+* 2:1 agreement to disagreement on server
+
 ## MicroMod
 
 ### Perms
-
 MicroMod is ACTUALLY a pity/shut up roll for those who want power within the server so you give them permissions that don't really matter all that much. This is the step before mod. They can manage roles and nicknames for new comers.
 
 ### Can lose if...
-
 A moderator any single monitor decides to. If there is any disagreement, it is removed.
 
+## Prereqs
+* Member for over a month
+* Little bitch
 
 ## Notes:
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.

@@ -7,5 +7,4 @@ This motive sits above all others ^^ and the pages here are meant to maintain or
 * **Rule 1:** Caleb is Caleb
 * **Rule 2:** Don't defy rule 3
 * **Rule 3:** Defy rule 2
-* **Rule 4:** Names must remain first name + last name and must not be anything other than that for anything more than 1 day
-* **Rule 5:** In the case of an argument over adding a channel or not- there must be a 2:1 agreement to disagreement before adding it. And the same for removing it.
+* **Rule 4:** In the case of an argument over adding a channel or not- there must be a 2:1 agreement to disagreement before adding it. And the same for removing it.

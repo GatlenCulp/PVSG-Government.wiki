@@ -29,7 +29,7 @@ Abuse of power including harassing a single person. Creation of many unnecessary
 ## MicroMod
 
 ### Perms
-MicroMod is ACTUALLY a pity/shut up roll for those who want power within the server so you give them permissions that don't really matter all that much. This is the step before mod. They can manage roles and nicknames for new comers. If you are a micromod reading this, congrats, you'll make a great mod one day.
+This is the step before mod. They can manage roles and nicknames for new comers.
 
 ### Can lose if...
 A moderator any single monitor decides to. If there is any disagreement, it is removed.
@@ -38,9 +38,10 @@ A moderator any single monitor decides to. If there is any disagreement, it is r
 * Member for over a month
 * Being a hippos left testicle
 * 2:1 agreement to disagreement on server
+* Haven taken the survey and told the MegaMod about it https://goo.gl/forms/qQUzmXebCh5bXtlo2
 
 ## YoctoMod
-Look up yocto. It's about as meaningless as we are.
+Look up yocto. It's about as meaningless as we are. This is for people who keep begging for mod even though it's against the rules and you just want them to shut up.
 
 ## Notes:
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.

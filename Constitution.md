@@ -2,6 +2,8 @@
 
 The PineViewSupportGroup was created to benefit ALL the students of PineView academically and socially by offering a safe place they can efficiently get school resources and help. Before a social server, this is an academic server meaning that the academic aspect take precedence over the social portion. This is one of the reasons for the nickname.
 
+This motive sits above all others ^^ and the pages here are meant to maintain order and stop arguments over what should and shouldn't happen so that way people don't get pissed at each other.
+
 * **Rule 1:** Caleb is Caleb
 * **Rule 2:** Don't defy rule 3
 * **Rule 3:** Defy rule 2

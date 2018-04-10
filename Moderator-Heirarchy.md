@@ -36,7 +36,7 @@ A moderator any single monitor decides to. If there is any disagreement, it is r
 
 ### Prereqs
 * Member for over a month
-* Little bitch (KAIDEN)
+* Being a hippos left testicle
 * 2:1 agreement to disagreement on server
 
 ## Notes:

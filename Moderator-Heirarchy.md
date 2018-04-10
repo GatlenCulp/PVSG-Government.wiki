@@ -16,7 +16,7 @@ Only if Gatlen Culp believes it should happen.
 ## Mod
 
 ### Perms
-The moderator is there to control spam, change nick names, and manage roles. They can give out MicroMod. They may ban a user if they really need to, but without reasonable cause, it may be taken away. Have mostly all permissions.
+The moderator is there to control spam, change nick names, and manage roles. They can give out MicroMod. They may kick a user if they really need to, but without reasonable cause, it may be taken away. Have mostly all permissions.
 
 ### Can lose if...
 Abuse of power including harassing a single person. Creation of many unnecessary PUBLIC channels (accessible to anyone and not just a couple of people). Changing nicknames to something besides their actual name for a prolonged amount of time.
@@ -41,3 +41,5 @@ A moderator any single monitor decides to. If there is any disagreement, it is r
 
 ## Notes:
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.
+* Failure to use mod for a school month will result in it being removed and having to start back over again
+* Mod should not be given to those who do not plan on using it. It is not a title. THESE MEANS ADDING ROLES AND STUFF, NOT KICKING AND CRAP.

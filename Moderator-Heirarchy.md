@@ -13,7 +13,7 @@ Only if Gatlen Culp believes it should happen.
 ## Mod
 
 ### Perms
-The moderator is there to control spam, change nick names, and manage roles. They can give out MicroMod.
+The moderator is there to control spam, change nick names, and manage roles. They can give out MicroMod. They may ban a user if they really need to, but without reasonable cause, it may be taken away. Have mostly all permissions.
 
 ### Can lose if...
 Abuse of power including harassing a single person. Creation of many unnecessary PUBLIC channels (accessible to anyone and not just a couple of people). Changing nicknames to something besides their actual name for a prolonged amount of time.

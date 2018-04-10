@@ -39,6 +39,9 @@ A moderator any single monitor decides to. If there is any disagreement, it is r
 * Being a hippos left testicle
 * 2:1 agreement to disagreement on server
 
+## YoctoMod
+Look up yocto. It's about as meaningless as we are.
+
 ## Notes:
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.
 * Failure to use mod for a school month will result in it being removed and having to start back over again

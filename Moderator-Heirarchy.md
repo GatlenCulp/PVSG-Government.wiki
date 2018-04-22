@@ -8,7 +8,7 @@ The goal of the moderator is similar to that of a police man and politician. It 
 These are only for class admins. That means there is one for class of 2022, 2021, 2020, etc. These people have full on administration to the server and will be given only by the original owner of the PVSG, Gatlen Culp. The future users of the PVSG will help decide who will get this role for their class. The major difference between MegaMod and Mod is that the MegaMod can create Mods.
 
 ### Can lose if...
-Only if Gatlen Culp believes it should happen.
+Only if Gatlen Culp believes it should happen. Or if there is 75% of users (obviously everyone can't be on, and this goes for every role, so there must be at least 30% people online to decide) decide to remove them.
 
 ### Prereqs
 * Is mod
@@ -19,7 +19,7 @@ Only if Gatlen Culp believes it should happen.
 The moderator is there to control spam, change nick names, and manage roles. They can give out MicroMod. They may kick a user if they really need to, but without reasonable cause, it may be taken away. Have mostly all permissions.
 
 ### Can lose if...
-Abuse of power including harassing a single person. Creation of many unnecessary PUBLIC channels (accessible to anyone and not just a couple of people). Changing nicknames to something besides their actual name for a prolonged amount of time.
+Abuse of power including harassing a single person. Creation of many unnecessary PUBLIC channels (accessible to anyone and not just a couple of people). Changing nicknames to something besides their actual name for a prolonged amount of time. Can be voted out if there is a 66% agreement to remove it on the server (see megamod lose).
 
 ### Prereqs
 * Member for over 3 months
@@ -32,7 +32,7 @@ Abuse of power including harassing a single person. Creation of many unnecessary
 This is the step before mod. They can manage roles and nicknames for new comers.
 
 ### Can lose if...
-A moderator any single monitor decides to. If there is any disagreement, it is removed.
+A moderator any single monitor decides to. If there is any disagreement, it is removed. Can be voted out if there is a 66% agreement to remove it on the server (see megamod lose).
 
 ### Prereqs
 * Member for over a month

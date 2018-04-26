@@ -8,4 +8,4 @@ To get a mod to do something, please report to a mod, if that fails, go to mega 
 
 When there is a case in which the current rules allow for and you change the rules, the current case passes using the current rules. (Basically, you can't change the rules in the moment a case is being decided so you can't make up rules as you go.)
 
-While this isn't directly applyable, this is should be how voting should be done: https://youtu.be/3Y3jE3B8HsE and https://youtu.be/3Y3jE3B8HsE
+While this isn't directly applyable, this is should be how voting should be done: https://youtu.be/3Y3jE3B8HsE and https://youtu.be/3Y3jE3B8HsE and https://youtu.be/QT0I-sdoSXU aaaaand other CGP Grey vids

@@ -8,6 +8,9 @@ Academic dishonesty on homework involves sending the answers for a problem that 
 * 1st case in a week: Day mute
 * 2nd case within the week: Week mute
 * 3rd case within the week: Kick
+* 9 Cases total: SUPA KICK
+
+Note: Do not kick if the person who cheated was not aware they were cheating, however if it is a repetitive act, action must be taken.
 
 ### Tests/Quizzes
 

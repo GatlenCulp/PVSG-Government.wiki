@@ -10,4 +10,4 @@ This motive sits above all others ^^ and the pages here are meant to maintain or
 * **Rule 4:** In the case of an argument over adding a channel or not- there must be a 2:1 agreement to disagreement before adding it. And the same for removing it.
 * **Rule 5:** Generally, if something isn't in these government documents, a 66% agreement to disagreement should make it happen.
 * **Rule 6:** Neel is a sweet and sour dumpling
-* **Rule 7:** Spoil Infinity War and I will personally end your life with my bare hands and a nail clipper Kaiden.
+* **Rule 7:** Spoil a movie (specifically Infinity War) and you will be carved like a turkey on Thanksgiving using nothing but a rusty nail clipper. I hope you have your tetanus shot you bastard.

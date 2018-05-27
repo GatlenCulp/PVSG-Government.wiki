@@ -2,6 +2,9 @@
 
 The goal of the moderator is similar to that of a police man and politician. It is to represent what the people want and also uphold the constitution of PVSG. On top of that, they are to manage spam and set up people when they join the server.
 
+## How to Apply (For MicroMod)
+Go to https://goo.gl/forms/UgpS2SKzureVGPEh2, inform the admins that you have submitted a form, and the vote will begin. If you don't get the vote required to become a mod, you may resubmit an application again in 4 months.
+
 ## MegaMod
 
 ### Perms

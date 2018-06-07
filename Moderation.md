@@ -42,6 +42,7 @@ A moderator any single monitor decides to. If there is any disagreement, it is r
 * Being a hippos left testicle
 * 2:1 agreement to disagreement on server
 * Haven taken the survey and told the MegaMod about it https://goo.gl/forms/qQUzmXebCh5bXtlo2
+* FOR FILLING OUT THE ABOVE, YOU WILL NEED TO DO THIS (don't tell anyone about this, this is a check to see if they actually read this): Instead of clicking the "Yes" button on the last answer, click the "Other" button and type "Yes"
 
 ## YoctoMod
 Look up yocto. It's about as meaningless as we are. This is for people who keep begging for mod even though it's against the rules and you just want them to shut up.

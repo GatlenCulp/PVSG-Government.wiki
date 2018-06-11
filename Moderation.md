@@ -15,6 +15,7 @@ Only if Gatlen Culp believes it should happen. Or if there is 75% of users (obvi
 
 ### Prereqs
 * Is mod
+* Gatboy supreme and the other MegaMods agree
 
 ## Mod
 
@@ -27,7 +28,9 @@ Abuse of power including harassing a single person. Creation of many unnecessary
 ### Prereqs
 * Member for over 3 months
 * 2:1 agreement to disagreement on server
-* Micromod for 2 weeks
+* Micromod for 3 weeks
+* Haven taken the survey and told the MegaMod about it https://goo.gl/forms/qQUzmXebCh5bXtlo2
+* FOR FILLING OUT THE ABOVE, YOU WILL NEED TO DO THIS (don't tell anyone about this, this is a check to see if they actually read this): Instead of clicking the "Yes" button on the last answer, click the "Other" button and type "Yes". If you don't do this, then your form will be thrown out as you have lied about reading this.
 
 ## MicroMod
 
@@ -62,6 +65,7 @@ All jokes aside, if someone wants mod and the max is already there, then ask any
 Compile the votes after 20 people or more have voted and look at the first choices, take the top 3 most popular.
 
 ## Notes:
+* Losing a vote to become any sort of mod means you must wait another month to reapply
 * Begging for mod repeatedly results in upright crucifixion, sorry, but it just can't be allowed.
 * Failure to use mod for a school month will result in it being removed and having to start back over again
 * Mod should not be given to those who do not plan on using it. It is not a title. THESE MEANS ADDING ROLES AND STUFF, NOT KICKING AND CRAP.

@@ -11,7 +11,7 @@ This is the most prevalent underlying mission behind PVSG. This wiki was created
 * **Rule 4:** Whenever the MODs are considering an idea, they will discuss it and vote without any student being able to participate. (You all won't have to worry about every little thing.)
 * **Rule 5:** MEGAMODs have executive order permissions and can remove a MOD without explicit permission.
 * **Rule 6:** MODs can refuse your request to become a MOD during MOD elections.
-* **Rule 7:** MEGAMOD is the law.
+* **Rule 7:** MEGAMOD is the law. 
 **Other Rules** 
 * **Rule 8:** The primary service of this server is for academic purposes.
 * **Rule 9:** As of November 2018, the entire Constitution of PVSG will serve as a guide, rather than rules.

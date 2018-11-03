@@ -1,10 +1,13 @@
-Muting can be initiated if there is 
-* Spam (specifically being 5 random messages within the time span of 1 minute or 5 longer random messages within the time span of 3 minutes (400 characters+). No kicking unless there is excessive spam over a period of 10 minutes.
-* Racial slur (see profanity page)
-* Harassment (if a mod, 4 others, and the harassed agree)
+Muting is initiated due to:
+* spam
+  * five random messages within 1 minute
+  * five 400+ character random messages within 3 minutes
+  * "excessive" spam over 10 minutes warrants a Kick
+* racial slurs
+  * see Profanity
+* harassment 
+  * a MOD, 4 students, and the victim must agree
 
-Can last for a maximum of 2 days
-
-However, mute times can be stacked. A racial slur and spam can result in a 4 days mute.
-
-No kicking unless there is excessive spam over a period of 10 minutes.
+Notes:
+* An individual mute is 0-48h
+* Mute times can be stacked (e.g. a racial slur and spam can result in a 96h mute)

@@ -1,1 +1,1 @@
-Besides the #bots-and-spam, bots may be used in other channels but use of the bot 5 times outside of the channel within a day results in a mute if requested.
+Bots may be used in #bots-and-spam, the designated bots channel. Bots are technically allowed to be used in other channels, but it is not recommended, as 5 bot commands outside of #bots-and-spam within 24h results in a mute (if requested by another user.) The only exception to this is PVSupportSlave (although PVSS is currently in development.)

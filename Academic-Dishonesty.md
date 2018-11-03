@@ -1,31 +1,34 @@
-As the server continues to grow, we need to maintain a good reputation and not become a cheating group chat. Saying that, there are different levels of cheating
+As PVSG continues to grow, it is necessary to maintain a good reputation and not become an academically dishonest server. With that being said, there are varying levels of cheating. 
 
-### Homework
+**According to PV's 2018-2019 academic Honor Code, WITNESSING academic dishonesty without adequately reporting it to the administration IS ACADEMIC DISHONESTY ITSELF.** 
 
-Academic dishonesty on homework involves sending the answers for a problem that the person did not already attempt to answer. Exceptions to this are when someone needs pictures of a worksheet or related but the person who has them has the answers written down on them. But be aware for those who do this frequently.
+Yikes. 
+
+### Homework 
+
+Academic dishonesty in relation to homework include sending answers to homework that another student did not already attempt to answer, as well as asking for answers to homework without attempting to answer them. 
 
 **Punishments:**
-* 1st case in a week: Day mute
-* 2nd case within the week: Week mute
-* 3rd case within the week: Kick
-* 9 Cases total: SUPA KICK
+* **Any case: immediate contact with teacher**
+* 1st case in a week: 24h Mute
+* 2nd case within the week: Kick
+* 3rd case within the week: Ban
 
-Note: Do not kick if the person who cheated was not aware they were cheating, however if it is a repetitive act, action must be taken.
+Note: Academic dishonesty is not taken lightly, and action must be taken no matter the circumstances. 
 
 ### Tests/Quizzes
 
-**For tests and quizzes you ARE allowed to share:**
-* If it was easy/hard
-* What items it focuses on "make sure you know your polyatomic ions"
+**You ARE allowed to share:**
+* Test/quiz difficulty (whether or not it was easy)
+* What you need to study 
+Neither of these scenarios reveal actual test content and are thus not considered academic dishonesty.
 
 **You ARE NOT allowed to share:**
 * Any specific questions or answers
 
-After EVERYONE has taken the test/quiz, you may then discuss the items above.
-
 **Punishments:**
-* 1st case: week mute
-* 2nd case: Kick
+* 1st case: Kick
+* 2nd case: Ban
 
 ### Doubt
-When in doubt about whether or not there is academic dishonesty, think about if the teacher would approve of the information being shared. Talk to them if you need to.
+Is there academic dishonesty? Think about whether or not your teacher would approve of the information being shared. If necessary, talk to them.

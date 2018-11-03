@@ -1,9 +1,3 @@
-Profanity is completely allowed in all channels though in the academic ones, it is recommended it be kept down a little bit. The only profanity that is not allowed is **racial slurs**. Using a racial slur results in a mute of up to 2 days.
+Profanity is entirely allowed in most channels, however, in academic channels (such as those in the CLASSES category), it is recommended to keep profanity to a minimum. The only usage of profanity that is not allowed is that of **racial slurs**. Use of a racial slur results in a mute of up to 48h.
 
-The only channel where profanity is not allowed is #no-profanity and that will result in mute up to 2 days.
-
-Something similar to a racial slur is not punishable but repeated to it over and over as to use the racial slur itself is punishable similarly.
-
-Example: Niggardly is fine but nigglet would not be okay if used to replace the n-word multiple times
-
-https://youtu.be/aQTJl2bwoZQ
+Words similar to racial slurs (hint: https://youtu.be/aQTJl2bwoZQ) are not punishable, except when repeated as to replace a racial slur, in which case it is similarly punishable.

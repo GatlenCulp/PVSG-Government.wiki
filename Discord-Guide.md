@@ -5,7 +5,8 @@ Welcome to PVSG, and welcome to [Discord](https://discordapp.com/)! Discord is s
 **3.** Basic user setup  
 **4.** Customizing notifications  
 **5.** File viewing and uploading  
-**6.** Miscellaneous  
+**6.** Markdown formatting
+**7.** Miscellaneous  
 
 ## 1. VERIFICATION  
 Assuming that you've already [created a Discord account](https://discordapp.com/register), you will be able to enjoy all of the basic functions that Discord has to offer. However, it's ***very important*** to **claim your account** by **verifying your email address.** This will ensure that you keep your DiscordTag (your Discord username) and ensure that you remain in PVSG. To claim your account, just click the **Resend** button at the top of Discord in your web client. It's also recommended to [download the desktop client](https://discordapp.com/download) for whatever operating system (Windows, macOS, Linux) you use. Discord works relatively well in the browser client, but to get the most functionality out of Discord, it's better to have the desktop client installed.  
@@ -94,7 +95,29 @@ In text channels in PVSG, you can upload pictures, GIFs, and other media as long
 !["Upload File" button](https://support.discordapp.com/hc/article_attachments/115001784631/mceclip17.png)  
 
 **Not only can you upload pictures, GIFs, and other files, but Discord also supports *Soundcloud and YouTube embeds* in text channels as well! Just enter a SC or YT URL and Discord will embed your video/song in PVSG for anyone to watch or listen to.**  
-## 6. MISCELLANEOUS
+## 6. MARKDOWN FORMATTING
+Discord uses Markdown, a simple plaintext formatting system that helps you *emphasize* **your *messages***. Most of Markdown involves adding a few characters before and after your desired text to change it. Here's how to use Markdown.
+***
+### Text Styles
+* *Italics* - \*text\* OR \_text\_
+* **Bold** - \*\*text\*\*
+* ***Bold Italics*** - \*\*\*text\*\*\*
+* Underline (not supported by GitHub) - \_\_text\_\_
+* *Underline Italics* - \_\_\*text\*\_\_
+* **Underline Bold** - \_\_\*\*text\*\*\_\_
+* ***Underline Bold Italics*** - \_\_\*\*\*text\*\*\*\_\_
+* ~~Strikethrough~~ - \~\~text\~\~
+***
+If you don't want to use Markdown, you can include a backslash ("\\") character in front of your otherwise Markdown statement, and it will "escape" the Markdown formatting, meaning that you will be able to see asterisks, underlines, or tildes as they would normally appear.
+***
+### Code Blocks (advanced formatting)
+`One-line code blocks` are made by wrapping text in backticks ("\`"). (e.g. \`text\`)  
+```  
+Multi-line code blocks are made by wrapping text in three backticks ("```"). (e.g. ``` text1
+                                                                               text2```    )
+```  
+**Syntax highlighting** can be used to denote a specific language and highlight text within a code block, by typing the name of the language immediately after the first three initial backticks.  
+## 7. MISCELLANEOUS
 * [Discord Help Center](https://support.discordapp.com/hc/en-us)
 * [Discord Twitter](https://twitter.com/discordapp)
 * [Discord Facebook](https://www.facebook.com/discordapp/)

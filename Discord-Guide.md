@@ -6,7 +6,7 @@ Welcome to PVSG, and welcome to [Discord](https://discordapp.com/)! Discord is s
 **4.** Customizing notifications  
 **5.** File viewing and uploading  
 **6.** Markdown formatting
-**7.** Miscellaneous  
+**7.** Discord links  
 
 ## 1. VERIFICATION  
 Assuming that you've already [created a Discord account](https://discordapp.com/register), you will be able to enjoy all of the basic functions that Discord has to offer. However, it's ***very important*** to **claim your account** by **verifying your email address.** This will ensure that you keep your DiscordTag (your Discord username) and ensure that you remain in PVSG. To claim your account, just click the **Resend** button at the top of Discord in your web client. It's also recommended to [download the desktop client](https://discordapp.com/download) for whatever operating system (Windows, macOS, Linux) you use. Discord works relatively well in the browser client, but to get the most functionality out of Discord, it's better to have the desktop client installed.  
@@ -20,7 +20,7 @@ PVSG, along with most of Discord, is a **server.** Servers act as individual hub
 ![Server list](https://support.discordapp.com/hc/article_attachments/115001783732/mceclip4.png)  
 *You can also rearrange your server list by dragging server icons up and down!*  
 
-The column on the right-hand side of Discord is the **user list**, a list of all of the users who have access to the current text channel. The user list shows everyone's status (Online/Idle/Do Not Disturb/Offline) and their playing status (what game they are playing. Remember, Discord was designed for video game communication!) The user list is also very useful for messaging people, as **right-clicking on someone** in the user list will open a menu, with a **Message** button to directly message other users. This also works everywhere usernames appear (chat section, voice channel lists). This menu also includes a **Profile** button to open a user's profile.  
+The column on the right-hand side of Discord is the **user list**, a list of all of the users who have access to the current text channel. The user list shows everyone's status (Online/Idle/Do Not Disturb/Streaming/Offline) and their playing status (what game they are playing. Remember, Discord was designed for video game communication!) The user list is also very useful for messaging people, as **right-clicking on someone** in the user list will open a menu, with a **Message** button to directly message other users. This also works everywhere usernames appear (chat section, voice channel lists). This menu also includes a **Profile** button to open a user's profile.  
 
 You can also left-click on anyone in the user list to open an information window with a link to their profile, a list of their roles in the current server, and your "note" (see #2.7).
 
@@ -55,6 +55,33 @@ Along with the **Profile**, **Mention**, and **Message** buttons, the user menu 
 * **Add Friend** - adds a user
 * **Block** - blocks a user
 * **Roles** - views a list of a user's roles in the current server
+## 2.8 STATUS
+Discord has five separate online statuses that allow you to decide how your user appears to others. To change your status, left-click your user avatar in the bottom-left corner of the Discord client.  
+
+![Status manual override](https://support.discordapp.com/hc/en-us/article_attachments/212710088/Clickhere.png)
+
+The status selection menu will pop up. **Online** is the default status, represented by green. You will automatically switch to **Idle** (yellow) if you're AFK for a certain amount of time, but it can also be manually selected in the pop-up status selection menu. **Do Not Disturb (DnD)** (red) disables all desktop notifications when manually selected. You will automatically switch to **Offline** (gray) if you completely log out of Discord, but you can set yourself to **Invisible** which makes your user appear completely offline. Additionally, if you stream on Twitch or YouTube Gaming, you will automatically switch to **Streaming** (purple) when you stream.  
+## 2.9 CHAT WINDOW SEARCH
+The Discord search function incorporates a few different tools and filters to help you find what you need in PVSG or any server.  
+
+![Discord search function](https://support.discordapp.com/hc/en-us/article_attachments/115004619528/SearchBar.png)
+
+Using the search function, you can refer to anything sent in PVSG as far back as its inception (August 2017). To search, just click the search bar in the top-right corner of Discord, or use `Ctrl+F` (Windows) or `⌘+F` (macOS). This will bring up a window with available search options. Using these search options will filter your next search. As of Discord v0.0.301, there are seven filters that you can use:
+* **from** - narrows search results to a specific user
+* **has** - narrows search results to messages containing links, embeds, files, videos, images, or sound
+* **in** - narrows search results to a specific channel
+* **before**, **during**, **after** - narrows search results to a specific time range
+* **mentions** - narrows search results to messages mentioning a specific user  
+
+Example: `from:blockw#5232 in:#general during:2018-11-03`  
+
+Once you've made your search query, the list of results will appear in the Search menu on the right-hand side of Discord. You can select a **recency** (sorted chronologically) or **relevancy** (sorted relatively to your search query) sorting method.  
+
+![Recency/relevancy](https://support.discordapp.com/hc/en-us/article_attachments/115000551868/RecencyTab.png)
+
+You can then click the **Jump** button in the top-right corner of your desired message.  
+
+!["Jump" button](https://support.discordapp.com/hc/en-us/article_attachments/115000551888/NotMeme.png)
 ## 3. BASIC USER SETUP
 Once you've been set up in PVSG by a MOD, you can check out your **User Settings** menu and other menus to do basic user customization. Settings that affect your user profile, and aren't server-specific, the User Settings menu is the place to start. It can be found by clicking the gear icon next to your username.  
 
@@ -68,7 +95,9 @@ You can connect your **[Twitch](https://support.discordapp.com/hc/en-us/articles
 
 !["Connections" tab](https://support.discordapp.com/hc/article_attachments/360007741292/2_.jpg)  
 
-On the **Privacy & Safety** tab, you can manage who can add you as a friend.
+On the **Privacy & Safety** tab, you can manage who can add you as a friend, as well as Data Privacy controls. Data privacy controls allow you to disable Discord data collection if you want to.  
+
+![Data privacy controls](https://support.discordapp.com/hc/article_attachments/360005238651/DPR.PNG)
 
 On the **Voice & Video** tab, you can set your input device (headset, microphone) and output device (headphones, speakers), adjust input/output volume, and switch between Voice Activity and Push-to-Talk (PTT). Voice Activity is the default method of voice communication, where Discord automatically determines your microphone's input sensitivity and allows you to speak in voice channels. Push-to-Talk is a less common method of voice communication where Discord requires you to set a PTT keybind, and in order to speak, the keybind must be actively pressed. It is recommended to use Voice Activity, but PTT is required in PVSG's **Meetings** voice channel. The **Input Sensitivity** section includes a slider to adjust the sensitivity of your microphone, in order to avoid picking up background noise.  
 
@@ -76,8 +105,8 @@ The **Notifications** tab allows you to adjust notifications as well as sound no
 
 The **Language** tab allows you to change the UI language.
 
-In the **Appearance** tab, you can select your Discord theme. With that being said...
-# USE DARK THEME OR YOU WILL BE SACRIFICED TO THE GARDEN GNOME OUTSIDE OF THE MEDIA CENTER
+In the **Appearance** tab, you can select your Discord theme, message display method, chat font scaling, and zoom level. The Cozy message display method is the default method, which displays user profile pictures, which the Compact method does not. Chat font scaling and zoom level allow you to change the font size in the chat window and zoom in and out. With that being said...
+# USE THE DARK THEME OR YOU WILL BE SACRIFICED TO THE GARDEN GNOME OUTSIDE OF THE MEDIA CENTER
 ## 4. CUSTOMIZING NOTIFICATIONS
 Discord's notification settings allow you to customize how often you want to be notified. Notification settings consist of ***per-server*** notifications and ***global*** notifications. In the User Settings menu, there is a **Notifications** tab for editing ***global* notification settings**.  
 
@@ -88,7 +117,9 @@ To edit ***per-server* notifications** in PVSG, click the V icon next to the ser
 
 !["Notification Settings" option](https://support.discordapp.com/hc/article_attachments/360007743032/3_.jpg)  
 
-This menu allows you to mute PVSG, suppress @everyone and @role mentions (although suppressing @role mentions is **not** recommended), and choose the frequency of desktop notifications (if you use the desktop app) in PVSG.  
+This menu allows you to mute PVSG, suppress @everyone and @role mentions (although suppressing @role mentions is **not** recommended), and choose the frequency of desktop notifications (if you use the desktop app) in PVSG.
+
+You can also mute individual channels in both PVSG and other servers,  
 ## 5. FILE VIEWING AND UPLOADS
 In text channels in PVSG, you can upload pictures, GIFs, and other media as long as each file is **under 8MB in size.** To do this, you can drag-and-drop media directly from your computer, use `Ctrl+V` (Windows) or `⌘+V` (macOS) to paste images stored on the clipboard (very useful for screenshots!), or click the **Upload File** button next to the Message box.  
 
@@ -117,7 +148,12 @@ Multi-line code blocks are made by wrapping text in three backticks ("```"). (e.
                                                                                text2```    )
 ```  
 **Syntax highlighting** can be used to denote a specific language and highlight text within a code block, by typing the name of the language immediately after the first three initial backticks.  
-## 7. MISCELLANEOUS
+## 7. DISCORD LINKS
+* **[Discord Request Submission](https://support.discordapp.com/hc/en-us/requests/new)**
+* **[Discord Hotkey Reference \[Windows\]](https://support.discordapp.com/hc/en-us/articles/225977308--Windows-Discord-Hotkeys)**
+* **[Discord Hotkey Reference \[macOS\]](https://support.discordapp.com/hc/en-us/articles/225878307--macOS-Discord-Hotkeys)**
 * [Discord Help Center](https://support.discordapp.com/hc/en-us)
+* [Discord Testers](https://discord.gg/discord-testers)
 * [Discord Twitter](https://twitter.com/discordapp)
 * [Discord Facebook](https://www.facebook.com/discordapp/)
+* [Discord Support Email](mailto:support@discordapp.com)

@@ -119,7 +119,7 @@ To edit ***per-server* notifications** in PVSG, click the V icon next to the ser
 
 This menu allows you to mute PVSG, suppress @everyone and @role mentions (although suppressing @role mentions is **not** recommended), and choose the frequency of desktop notifications (if you use the desktop app) in PVSG.
 
-You can also mute individual channels in both PVSG and other servers,  
+You can also mute individual channels in both PVSG and other servers, by clicking the **Mute** icon in the top-right corner of Discord. Muting a channel prevents unread indicators and notifications from appearing unless you are mentioned. As an extension of muting channels, you can **hide** them. To hide muted channels in PVSG or any server, click the V icon next to the server name, and click the **"Hide Muted Channels"** option.  
 ## 5. FILE VIEWING AND UPLOADS
 In text channels in PVSG, you can upload pictures, GIFs, and other media as long as each file is **under 8MB in size.** To do this, you can drag-and-drop media directly from your computer, use `Ctrl+V` (Windows) or `⌘+V` (macOS) to paste images stored on the clipboard (very useful for screenshots!), or click the **Upload File** button next to the Message box.  
 
@@ -152,6 +152,8 @@ Multi-line code blocks are made by wrapping text in three backticks ("```"). (e.
 * **[Discord Request Submission](https://support.discordapp.com/hc/en-us/requests/new)**
 * **[Discord Hotkey Reference \[Windows\]](https://support.discordapp.com/hc/en-us/articles/225977308--Windows-Discord-Hotkeys)**
 * **[Discord Hotkey Reference \[macOS\]](https://support.discordapp.com/hc/en-us/articles/225878307--macOS-Discord-Hotkeys)**
+* [Discord Quick Switcher Tutorial](https://support.discordapp.com/hc/en-us/articles/115000070311-Quick-Switcher-T-A-Y-N-E-)
+* [Discord Disable Auto-Start Tutorial](https://support.discordapp.com/hc/en-us/articles/211339918-How-do-I-disable-auto-start-on-launch-)
 * [Discord Help Center](https://support.discordapp.com/hc/en-us)
 * [Discord Testers](https://discord.gg/discord-testers)
 * [Discord Twitter](https://twitter.com/discordapp)

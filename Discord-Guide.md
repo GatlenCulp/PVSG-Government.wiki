@@ -5,7 +5,7 @@ Welcome to PVSG, and welcome to [Discord](https://discordapp.com/)! Discord is s
 **3.** Basic user setup  
 **4.** Customizing notifications  
 **5.** File viewing and uploading  
-**6.** Markdown formatting
+**6.** Markdown formatting  
 **7.** Discord links  
 
 ## 1. VERIFICATION  

@@ -29,3 +29,9 @@
 * #anime - where WEEBS discuss anime-related things
 * #photography - the art or practice of taking and processing photographs
 * #pets - photographs or videos of cute animals
+
+## CLASSES  
+Class channels include academic conversation related to certain classes. Class channels are formatted as `#<emoji><class>` (Ex: `#➗alg-and-geo`, `#🎨art`)
+
+## YEARS  
+Year channels (casual chat) include non-academic conversation related to each grade. #alumni is self-explanatory. (Ex: `#2020`, `#2021`)

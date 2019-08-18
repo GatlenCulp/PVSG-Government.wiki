@@ -5,15 +5,13 @@ The goal of the Moderator is similar to that of a policeman or a politician. A m
 ## MEGAMOD
 
 ### Permissions
-The MEGAMOD role is only for class administrators. There is 1 MEGAMOD per grade. MEGAMODs have administration permissions in PVSG and are selected by Gatlen Culp. The future users of the PVSG will help decide who will get this role for their class.
+The MEGAMOD role is only for class administrators. There is 1 MEGAMOD per grade. MEGAMODs have administration permissions in PVSG. The future users of the PVSG will help decide who will get this role for their class.
 
 ### Impeachment
-* Gatlen Culp's explicit decision
 * 75% of users' decision, with at least 30% of people online to decide
 
 ### Prerequisites
 * The applicant must be a MOD
-* Gatlen and the other MEGAMODs must agree
 
 ## MOD
 

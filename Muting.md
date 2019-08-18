@@ -11,3 +11,4 @@ Muting is initiated due to:
 Notes:
 * An individual mute is 0-48h
 * Mute times can be stacked (e.g. a racial slur and spam can result in a 96h mute)
+* As always, MODs and MEGAMODs have the final say on whether a mute is deserved in all instances

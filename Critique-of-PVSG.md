@@ -11,6 +11,6 @@ Haiku time!
 ### PVSG Suggestions:
 It is recommended that you submit suggestions through the following form for the reasons stated above.
 ***
-Link: https://goo.gl/forms/UvRzsZVdEWkqZv953  
+Link: https://forms.gle/2uKHDwRL9kPjYkbY8  
 
 Note: this is required for the Contributor role

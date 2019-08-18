@@ -24,3 +24,8 @@
 * #pvsg-server - PVSG Minecraft server (IP is `35.243.178.156:25565`, connect on `1.14.4`)
 
 ## EXTRACURRICULAR
+
+* #gaming - where GAMERS discuss gaming-related things
+* #anime - where WEEBS discuss anime-related things
+* #photography - the art or practice of taking and processing photographs
+* #pets - photographs or videos of cute animals

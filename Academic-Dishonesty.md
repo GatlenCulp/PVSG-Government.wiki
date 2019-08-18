@@ -1,12 +1,12 @@
 As PVSG continues to grow, it is necessary to maintain a good reputation and not become an academically dishonest server. With that being said, there are varying levels of cheating. 
 
-**According to PV's 2018-2019 academic Honor Code, WITNESSING academic dishonesty without adequately reporting it to the administration IS ACADEMIC DISHONESTY ITSELF.** 
+**According to PV's 2019-2020 academic Honor Code, WITNESSING academic dishonesty without adequately reporting it to the administration IS ACADEMIC DISHONESTY ITSELF.** 
 
 Yikes. 
 
 ### Homework 
 
-Academic dishonesty in relation to homework include sending answers to homework that another student did not already attempt to answer, as well as asking for answers to homework without attempting to answer them. 
+Academic dishonesty in relation to homework include sending answers to homework that another student did not already attempt to answer, as well as asking for answers to homework without attempting to answer them. However, sending information about homework (including templates) to those who do not have it does not count as academic dishonesty. As always, MODs and MEGAMODs have the final say on whether a specific case is academic dishonesty.  
 
 **Punishments:**
 * **Any case: immediate contact with teacher**

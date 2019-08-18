@@ -27,10 +27,7 @@ MODs exist to control spam, edit nicknames, and manage roles. MODs may kick user
 ### Prerequisites
 * None
 
-## YOCTOMOD
-"Yocto-" is a unit prefix in the metric system denoting a factor of 10^-24, or 0.000000000000000000000001. Yocto is an order of magnitude about as meaningless as we are. The YOCTOMOD role is a quick solution to those who beg for MOD despite it being in violation of the Constitution of PVSG.
-
-## MOD Elections (see Rules #1, #6)
+## MOD Elections (see Rules #1, #5)
 MOD elections will take place at the beginning of each school year and during winter break. Any student is able to campaign for a MOD position, and current MODs must reapply in order to remain in office. MODs can refuse your request to become a MOD during MOD elections.
 
 ## Proportions:

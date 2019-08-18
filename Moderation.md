@@ -12,11 +12,12 @@ The MEGAMOD role is only for class administrators. There is 1 MEGAMOD per grade.
 
 ### Prerequisites
 * The applicant must be a MOD
+* The applicant must win a MEGAMOD election (see [MEGAMOD Election guidelines](#megamod-elections))
 
 ## MOD
 
 ### Permissions
-MODs exist to control spam, edit nicknames, and manage roles. MODs may kick users if necessary. MODs have mostly all permissions.
+MODs exist to control spam, edit nicknames, and manage roles. MODs may kick users if necessary. MODs have mostly all permissions. However, MODs are not Administrators.  
 
 ### Impeachment (as a result of...)
 * Abuse of power (including individual harassment)
@@ -28,7 +29,9 @@ MODs exist to control spam, edit nicknames, and manage roles. MODs may kick user
 * None
 
 ## MOD Elections (see Rules #1, #5)
-MOD elections will take place at the beginning of each school year and during winter break. Any student is able to campaign for a MOD position, and current MODs must reapply in order to remain in office. MODs can refuse your request to become a MOD during MOD elections.
+MOD elections will take place at the beginning of each school year and during winter break. Any student is able to campaign for a MOD position, and current MODs must reapply in order to remain in office. MODs can refuse your request to become a MOD during MOD elections.  
+
+## MEGAMOD Elections
 
 ## Proportions:
 * MOD: There should be 1 MOD per every 25 people per grade

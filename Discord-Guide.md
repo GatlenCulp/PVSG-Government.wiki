@@ -137,7 +137,9 @@ Discord uses Markdown, a simple plaintext formatting system that helps you *emph
 * *Underline Italics* - \_\_\*text\*\_\_
 * **Underline Bold** - \_\_\*\*text\*\*\_\_
 * ***Underline Bold Italics*** - \_\_\*\*\*text\*\*\*\_\_
-* ~~Strikethrough~~ - \~\~text\~\~
+* <details><summary>Spoiler</summary>Spoiler</details>
+
+   ||text||
 ***
 If you don't want to use Markdown, you can include a backslash ("\\") character in front of your otherwise Markdown statement, and it will "escape" the Markdown formatting, meaning that you will be able to see asterisks, underlines, or tildes as they would normally appear.
 ***
@@ -148,6 +150,10 @@ Multi-line code blocks are made by wrapping text in three backticks ("```"). (e.
                                                                                text2```    )
 ```  
 **Syntax highlighting** can be used to denote a specific language and highlight text within a code block, by typing the name of the language immediately after the first three initial backticks.  
+### Blockquotes (advanced formatting)
+> One-line blockquotes are made by typing a greater-than sign ("\>") at the beginning of a line of text. (e.g. \> text)
+
+> Multi-line blockquotes are made by typing three greater-than signs ("\>\>\>") at the beginning of a line of text. (e.g. \>\>\> text1\\ntext2)
 ## 7. DISCORD LINKS
 * **[Discord Request Submission](https://support.discordapp.com/hc/en-us/requests/new)**
 * **[Discord Hotkey Reference \[Windows\]](https://support.discordapp.com/hc/en-us/articles/225977308--Windows-Discord-Hotkeys)**

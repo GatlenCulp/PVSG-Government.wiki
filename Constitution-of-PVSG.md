@@ -10,7 +10,7 @@ This is the most prevalent underlying mission behind PVSG. This wiki was created
 * **Rule 3:** Do not ask for MOD, or other roles, unless you have proof that you are entitled to them but did not receive them. Don't beg, ask nicely.
 * **Rule 4:** MEGAMODs have executive order permissions and can remove a MOD without explicit permission.
 * **Rule 5:** MODs can refuse your request to become a MOD during MOD elections.
-* **Rule 6:** MODs can decide anything which is [necessary and proper](https://www.law.cornell.edu/constitution/articlei#section8) to execute any power vested in them by this Constitution in the government of PVSG.
+* **Rule 6:** MODs can decide anything which is [necessary and proper](https://www.law.cornell.edu/constitution/articlei#section8) to execute any power vested in them by this Constitution or the government of PVSG.
 
 **Other Rules** 
 * **Rule 7:** The primary service of this server is for academic purposes.

@@ -5,7 +5,7 @@ The goal of the Moderator is similar to that of a policeman or a politician. A m
 ## MEGAMOD
 
 ### Permissions
-The MEGAMOD role is only for class administrators. There is 1 MEGAMOD per grade. MEGAMODs have administration permissions in PVSG. The future users of the PVSG will help decide who will get this role for their class.
+The MEGAMOD role is only for class administrators. MEGAMODs have administration permissions in PVSG. The future users of the PVSG will help decide who will get this role for their class.
 
 ### Impeachment
 * 75% of users' decision, with at least 30% of people online to decide
@@ -29,11 +29,11 @@ MODs exist to control spam, edit nicknames, and manage roles. MODs may kick user
 * None
 
 ## MOD Elections (see Rules #1, #5)  
-MOD elections will take place at the beginning of each school year and during winter break. Any student is able to campaign for a MOD position, and current MODs must reapply in order to remain in office. MODs can refuse your request to become a MOD during MOD elections.  
+MOD elections will take place at the beginning of each school year and during winter break. Most students are able to campaign for MOD positions, and current MODs must reapply in order to remain in office. MODs can refuse your request to become a MOD during MOD elections.  
 
 ## MEGAMOD Elections  
-MEGAMOD elections occur after every MOD election when there are multiple MODs in a grade which is entitled to a MEGAMOD but does not have a current one, or only when a current MEGAMOD retires as a MOD. The MODs in their grade each get one vote to decide who will become a MEGAMOD.
+MEGAMOD elections occur after every MOD election when there are multiple MODs in a grade, or when a current MEGAMOD retires as a MOD. The STUDENTS each get one vote to decide who will become a MEGAMOD.
 
 ## Proportions:
-* MOD: There should be 1 MOD per every 25 people per grade
-* MEGAMOD: There should be 1 MEGAMOD per grade which has two or more MODs.
+* MOD: The MOD numbers are determined by a new (as of 8/14/20) algorithm, which considers the whole PVSG population.
+* MEGAMOD: There should be a MEGAMOD in every grade which has two or more MODs.
